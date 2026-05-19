@@ -17,7 +17,7 @@ return new class extends Migration
             $table->string('descricao');
             $table->string('imagem');
             $table->decimal('valor', 5, 2);
-            $table->enum('publicado', ['sim', 'não'])->default('não');
+            $table->enum('publicado', ['sim', 'nao'])->default('nao');
             $table->timestamps();
         });
     }
